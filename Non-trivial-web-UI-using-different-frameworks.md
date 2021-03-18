@@ -1,0 +1,36 @@
+## Problem statement
+
+Build the UI of a web application that does the following:
+
+* user uploads a csv file containing people name and emails in three columns: first name, last name, and email
+* if the column names don't match predefined field names first_name, last_name, and email then the user needs to match the columns from the csv file with the column names
+* Extra: match by default the email field based on the data format
+* display a preview of the parsed csv in a data table limited to the first 10 records
+* display errors if any
+* allow for various line terminators, quotes, and field separators
+* Allow the user to submit the parsed fields to a server. The request is a POST with a JSON containing a collection of fields {first_name: 'John', last_name: 'Doe', email: 'john.doe@anonymous.com}. We don't worry about the server, just want to send the right format.
+
+## Design Study Element
+
+You can easily use this problem as a kata. To make it a design study, you would need to implement it in different ways, or to study different solutions submitted by other people. 
+
+To simplify the implementation, I suggest using the [Papa parse library](https://www.papaparse.com/) for csv files.
+
+Here are some possible implementations that would allow us to compare different designs:
+
+* Plain Javascript - not even jquery
+* Javascript + jQuery
+* Material design components, without any extras
+* React
+* Vue.js
+* Angular.js
+
+To these variations, we can add variation in the way we write tests:
+* Jasmine
+* Ava
+* Tape
+* Mocha
+* Jest
+* Puppeteer
+
+Reference: [a review of javascript unit test libraries](https://raygun.com/blog/javascript-unit-testing-frameworks/) in 2020

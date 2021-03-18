@@ -12,7 +12,14 @@ Build the UI of a web application that does the following:
 
 ## Design Study
 
-You can easily use this problem as a kata. To make it a design study, you would need to implement it in different ways, or to study different solutions submitted by other people. 
+You can easily use this problem as a kata. To make it a design study, you would need to implement it in different ways (or to study different solutions submitted by other people) and compare its design qualities:
+
+* clarity of the code
+* changeability
+* performance
+* testability
+
+## Useful
 
 To simplify the implementation, I suggest using the [Papa parse library](https://www.papaparse.com/) for csv files.
 

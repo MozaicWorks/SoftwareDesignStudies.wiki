@@ -33,7 +33,7 @@ To these variations, we can add variation in the way we write tests:
 * Jest
 * Puppeteer
 
-Reference: [a review of javascript unit test libraries](https://raygun.com/blog/javascript-unit-testing-frameworks/) in 2020
+Reference: [a review of javascript unit test libraries in 2020](https://raygun.com/blog/javascript-unit-testing-frameworks/)
 
 Or, if you prefer, add options for deployment: turn the application into a mobile or a progressive web app.
 

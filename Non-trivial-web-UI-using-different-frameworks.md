@@ -10,7 +10,7 @@ Build the UI of a web application that does the following:
 * allow for various line terminators, quotes, and field separators
 * Allow the user to submit the parsed fields to a server. The request is a POST with a JSON containing a collection of fields {first_name: 'John', last_name: 'Doe', email: 'john.doe@anonymous.com}. We don't worry about the server, just want to send the right format.
 
-## Design Study Element
+## Design Study
 
 You can easily use this problem as a kata. To make it a design study, you would need to implement it in different ways, or to study different solutions submitted by other people. 
 
@@ -34,3 +34,9 @@ To these variations, we can add variation in the way we write tests:
 * Puppeteer
 
 Reference: [a review of javascript unit test libraries](https://raygun.com/blog/javascript-unit-testing-frameworks/) in 2020
+
+# Implementations
+
+If this sounds interesting to you, then: pick one of the options, implement the UI and send the url to your repo so that we can list it here. A write-up of a comparison between different solutions is also interesting - so submit that as well.
+
+More than anything, Have Fun!

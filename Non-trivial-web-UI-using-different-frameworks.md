@@ -19,9 +19,8 @@ You can easily use this problem as a kata. To make it a design study, you would 
 * performance
 * testability
 
-## Useful
+## Variations
 
-To simplify the implementation, I suggest using the [Papa parse library](https://www.papaparse.com/) for csv files.
 
 Here are some possible implementations that would allow us to compare different designs:
 
@@ -44,6 +43,9 @@ Reference: [a review of javascript unit test libraries in 2020](https://raygun.c
 
 Or, if you prefer, add options for deployment: turn the application into a mobile or a progressive web app.
 
+## Useful
+
+To simplify the implementation, I suggest using the [Papa parse library](https://www.papaparse.com/) for csv files.
 # Implementations
 
 If this sounds interesting to you, then: pick one of the options, implement the UI and send the url to your repo so that we can list it here. A write-up of a comparison between different solutions is also interesting - so submit that as well.

@@ -8,51 +8,6 @@ Other design disciplines have found ways to teach the necessary skills to people
 
 Like [coding katas](https://en.wikipedia.org/wiki/Kata_(programming)), design studies are a way to practice. Unlike coding katas, design studies are based on common problems we find in production and are focused on solving the problem within the constraints of production environments.
 
-## Design Qualities
-
-When working on a design study, it's important to clarify what design qualities you want to achieve. The design qualities depend on the production context. So it's partly your choice, because you often need to use existing tools, systems or structures that are your constraints.
-
-If you don't know where to start, here is a list of design qualities to start from:
-
-### Changeability
-   * If a user comes and asks you for a change in 3 months, how easy it is to add it?
-   * What kind of changes does your design allow?
-   * Changeability can typically be achieved through:
-      * Clean Code
-      * [SOLID Principles](https://en.wikipedia.org/wiki/SOLID)
-      * [The Four Elements of Simple Design](https://martinfowler.com/bliki/BeckDesignRules.html)
-### Simplicity and Conciseness
-   * Can you make the code shorter while maintaining clarity?
-   * Can you reduce to solutions that involve fewer parts, fewer code constructs, fewer conditionals?
-   * Can you use immutable data?
-### Performance
-Are there simple ways to improve the performance without affecting the other qualities? (Hint: a common one is to transform collections in parallel)
-
-## Just exploring
-
-Sometimes, a design study is useful to just explore an idea. For example, check a design study on [functional composability](https://github.com/alexboly/composabilityDesignStudy), and another one on [property based testing and immutability](https://github.com/alexboly/pacmanKataPropertyBasedGroovy). Check also the [React Design Study](https://hackernoon.com/the-react-state-museum-a278c726315) that has more examples and details.
-
-## Hints for the practice of a design study
-
-These are things that can help you when doing design studies:
-
-* Start with a clear goal: "explore X" or "solve problem X with these design qualities"
-* Choose an interesting problem or an interesting goal
-* Use [Test Driven Development](https://en.wikipedia.org/wiki/Test-driven_development) to drive the design
-* First make things work in the easiest way possible, then refactor towards the design qualities you seek
-* Use very precise names
-* Delay performance improvements, unless you have a clear idea how to do it
-* Ask interesting questions and explore
-* Have fun!
-
-## Most complex problems have composed simpler solutions
-
-A typical complaint about any design exercise is that they are too simple. While a design study is arbitrarily complex (you can build a complete twitter clone if you want to), it's unlikely you will have the time to properly explore a lot of complex problems.
-
-It turns out however that most complex problems can simpler composed solutions. These simpler problems tend to repeat, and to compose in different ways. Knowing how to solve the simpler problems and how to split the complex into simple are two important software design skills.
-
-Also, solving the simpler problems will lead to improved design skills, which you can then use for new problems. It's anyway better than not making the effort at all.
-
 ## List of problems
 
 This is a rather random list. With your help, we can improve it and make it easier to use. But we had to start somewhere.
